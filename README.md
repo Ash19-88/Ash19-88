@@ -64,7 +64,7 @@ English (Professional Proficiency)
 
 ## 📌 Portfolio
 
-👉 https://ashtech-solutions-portfolio.vercel.app/
+👉 https://ayelen-llampa.vercel.app/
 
 
 ## Let's connect 
