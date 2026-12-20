@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ayelén Llampa</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=0E75B6&center=true&vCenter=true&width=900&lines=Frontend+Developer+%7C+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Building+scalable+UI+%26+SaaS+experiences;Remote+Team+Leader+%7C+English+C1%2FC2" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=0E75B6&center=true&vCenter=true&width=900&lines=Frontend+Developer+%7C+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Building+scalable+UI+%26+SaaS+experiences;Remote+Team+Leader+%7C+English+C1" alt="Typing SVG" />
 </p>
 
 <p align="center">
